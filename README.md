@@ -6,3 +6,4 @@
 4. https://github.com/run-llama/semtools
 5. https://github.com/tursodatabase/agentfs
 6. https://github.com/volcengine/OpenViking
+7. AFS — Agentic File System https://github.com/AIGNE-io/afs https://arxiv.org/abs/2512.05470
